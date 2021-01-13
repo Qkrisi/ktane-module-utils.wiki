@@ -33,4 +33,4 @@ These functions internally call `KMBossModule.GetIgnoredModules` and stores the 
 
 Use this function, so the above delegate can skip ignored modules!
 
-**ModuleExcpetion**: There is not `KMBossModule` component attached.
+**ModuleExcpetion**: There is no `KMBossModule` component attached.
