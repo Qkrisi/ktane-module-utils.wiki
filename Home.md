@@ -1,8 +1,17 @@
-To use the utilities, the class of the module has to derive from `KtaneModule` instead of `MonoBehaviour` (`KtaneModule` derives from `MonoBehaviour`, so Unity features will still be usable):
+To use the utilities, the class of the module has to derive from `KtaneModule` instead of `MonoBehaviour` (`KtaneModule` derives from `MonoBehaviour`, so Unity features will still be usable).
+
+`Awake`, `Start` and `Update` have to be overridden to use! (To use the utilities, the base methods have to be called if overridden!)
+
+**Example:**
 
 ```cs
 public class ModuleScript : KtaneModule
 {
+    protected override void Start()
+    {
+        base.Start();
+        //Write your own code here
+    }
 }
 ```
 
