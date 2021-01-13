@@ -31,9 +31,11 @@ protected void QueueActions(params Action[] actions);
 | Parameter name | Default value | Description |
 | -- | -- | -- |
 | id | DefaultID | The ID of the queue |
-| SplitYields | `false` | Indicates wether the coroutine should be splitted by its yields. *More detailed explanation below* |
+| SplitYields | `false` | Indicates whether the coroutine should be splitted by its yields. *More detailed explanation below* |
 | routines | - | The coroutines to queue |
 | actions | - | The actions to queue |
+
+**ArgumentException**: The specified ID is either null, or only has whitespaces.
 
 **Note:** To queue multiple coroutines or actions at the same time, seperate them by spaces (for ex. `QueueRoutines(Coroutine1(), Coroutine2())`)
 
@@ -96,7 +98,7 @@ IEnumerator PlayAnimation()
 
 ### *SplitYields
 
-When the `SplitYields` boolean is true, when the queue gets to the coroutine, only its first part will run (the code before the first yield), then the yield gets executed (for ex. `WaitForSeconds`), and then the next part will be put at the end of the queue.
+If the `SplitYields` argument is set to true, when the queue gets to the coroutine, only its first part will run (the code before the first yield), then the yield gets executed (for ex. `WaitForSeconds`), and then the next part will be put at the end of the queue.
 
 This cycle continues for every yield of the coroutine.
 
