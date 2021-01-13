@@ -1,0 +1,18 @@
+### Twitch Plays utilities
+
+## Twitch Plays ID
+
+```cs
+protected int TwitchID { get; }
+```
+
+The above proprety holds the ID Twitch Plays assigned to the module. Not recommended to be used before `KMBombModule.OnActivate`
+
+## Send message
+
+```cs
+protected void SendTwitchMessage(string message);
+protected void SendTwitchMessageFormat(string message, params object[] args);
+```
+
+If Twitch Plays is active, the above methods will send the specified message to the Twitch chat.
