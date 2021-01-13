@@ -1,6 +1,6 @@
 To use the utilities, the class of the module has to derive from `KtaneModule` instead of `MonoBehaviour` (`KtaneModule` derives from `MonoBehaviour`, so Unity features will still be usable).
 
-`Awake`, `Start` and `Update` have to be overridden to use! (To use the utilities, the base methods have to be called if overridden!)
+`Awake`, `Start` and `Update` have to be overridden in order to be used! (To use the utilities, the base methods have to be called if the aforementioned functions are overriden!)
 
 **Example:**
 
