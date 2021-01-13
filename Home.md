@@ -15,4 +15,6 @@ public class ModuleScript : KtaneModule
 }
 ```
 
+****
+
 To read about features for different categories, select the category on the table of contents on the right side.
