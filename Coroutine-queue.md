@@ -33,7 +33,7 @@ protected void QueueActions(params Action[] actions);
 | id | DefaultID | The ID of the queue |
 | SplitYields | `false` | Indicates wether the coroutine should be splitted by its yields. *More detailed explanation below* |
 | routines | - | The coroutines to queue |
-| actions | - | The actions to run |
+| actions | - | The actions to queue |
 
 **Note:** To queue multiple coroutines or actions at the same time, seperate them by spaces (for ex. `QueueRoutines(Coroutine1(), Coroutine2())`)
 
