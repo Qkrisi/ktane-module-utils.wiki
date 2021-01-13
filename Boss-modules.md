@@ -18,6 +18,8 @@ protected override void Start()
 }
 ```
 
+****
+
 ## Ignored modules
 
 To update the list of ignored modules, call the GetIgnoredModules() function:
