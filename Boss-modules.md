@@ -6,7 +6,7 @@
 protected Action<string, bool> OnNewStage;
 ```
 
-This delegate will be called every time a non-ignored module is solved.
+This delegate will be called every time a non-ignored* module is solved.
 
 The passed `string` is the name of the solved module, the passed `bool` will be true if every non-ignored module is solved or there's only one unsolved module left, otherwise false.
 
@@ -26,7 +26,7 @@ protected override void Start()
 
 ## Ignored modules
 
-To update the list of ignored modules, call the GetIgnoredModules() function:
+*To update the list of ignored modules, call the GetIgnoredModules() function:
 
 ```cs
 protected string[] GetIgnoredModules(string ModuleName, string[] @default = null);
