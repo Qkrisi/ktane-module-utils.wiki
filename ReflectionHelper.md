@@ -16,6 +16,6 @@ Gets the type with the specified name. If a non-null `assemblyName` is given, th
 public static IEnumerable<Type> GetSafeTypes(this Assembly assembly);
 ```
 
-Gets all the types in the passed assembly, handling [ReflectionTypeLoadException](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.reflectiontypeloadexception).
+Gets all the types in the given assembly, handling [ReflectionTypeLoadException](https://docs.microsoft.com/en-us/dotnet/api/system.reflection.reflectiontypeloadexception).
 
 If any other exceptions occur, the returned value will be an empty enumerable.
