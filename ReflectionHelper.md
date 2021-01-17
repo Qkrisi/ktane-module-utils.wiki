@@ -8,7 +8,7 @@ This class contains methods that help you find a specific type.
 public static Type FindType(string fullName, string assemblyName = null);
 ```
 
-Gets the type with the specified name. If a non-null, `assemblyName` is given, the type will be searched in the given assembly.
+Gets the type with the specified name. If a non-null `assemblyName` is given, the type will be searched in the given assembly.
 
 ****
 
