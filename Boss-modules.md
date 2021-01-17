@@ -2,9 +2,13 @@
 
 ## New stage delegate
 
-The `OnNewStage(string)` delegate will be called every time a new non-ignored module is solved.
+```cs
+protected Action<string, bool> OnNewStage;
+```
 
-The passed string is the name of the solved module.
+This delegate will be called every time a non-ignored module is solved.
+
+The passed `string` is the name of the solved module, the passed `bool` will be true if every non-ignored module is solved or there's only one unsolved module left, otherwise false.
 
 **Example:**
 
@@ -12,7 +16,7 @@ The passed string is the name of the solved module.
 protected override void Start()
 {
     base.Start();
-    OnNewStage += ModuleName => {     //Can be replaced with delegate(string ModuleName)
+    OnNewStage += (ModuleName, ReadyToSolve) => {     //Can be replaced with delegate(string ModuleName, bool ReadyToSolve)
         Debug.LogFormat("New solved module: {0}", ModuleName);
     }
 }
@@ -34,3 +38,11 @@ These functions internally call `KMBossModule.GetIgnoredModules` and stores the 
 Use this function, so the above delegate can skip ignored modules!
 
 **ModuleExcpetion**: There is no `KMBossModule` component attached.
+
+****
+
+```cs
+protected bool WatchSolves = true;
+```
+
+When set to false, the OnNewStage delegate won't be triggered.
