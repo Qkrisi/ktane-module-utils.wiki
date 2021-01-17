@@ -11,6 +11,14 @@ This property holds the ID of the module, most of the time used for logging.
 ****
 
 ```cs
+protected int MaxID {get;}
+```
+
+This property holds the highest ID of all the modules of the same type.
+
+****
+
+```cs
 protected KMBombInfo BombInfo {get;}
 ````
 
