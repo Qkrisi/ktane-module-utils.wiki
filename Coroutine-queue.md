@@ -1,12 +1,10 @@
 ### Coroutine queue
 
-The library offers an API to make sure the coroutines/actions don't run at the same time when there are multiple instances of the module.
+The library offers an API to make sure the coroutines don't run at the same time when there are multiple instances of the module.
 
 You can run multiple coroutine queues simultaneously using queue IDs.
 
-A queue will start its first coroutine or action immediately after its queued and will only advance when the coroutine or the action is finished*.
-
-**Note:** Coroutines and actions don't have separate queues.
+A queue will start its first coroutine immediately after its queued and will only advance when the coroutine is finished*.
 
 ****
 
@@ -23,9 +21,6 @@ protected void QueueRoutines(string id, bool SplitYields, params IEnumerator[] r
 protected void QueueRoutines(string id, params IEnumerator[] routines);
 protected void QueueRoutines(bool SplitYields, params IEnumerator[] routines);
 protected void QueueRoutines(params IEnumerator[] routines);
-
-protected void QueueActions(string id, params Action[] actions);
-protected void QueueActions(params Action[] actions);
 ```
 
 | Parameter name | Default value | Description |
@@ -33,11 +28,10 @@ protected void QueueActions(params Action[] actions);
 | id | DefaultID | The ID of the queue |
 | SplitYields | `false` | Indicates whether the coroutine should be splitted by its yields. *More detailed explanation below* |
 | routines | - | The coroutines to queue |
-| actions | - | The actions to queue |
 
 **ArgumentException**: The specified ID is either null, or only has whitespaces.
 
-**Note:** To queue multiple coroutines or actions at the same time, seperate them by spaces (for ex. `QueueRoutines(Coroutine1(), Coroutine2())`)
+**Note:** To queue multiple coroutines at the same time, seperate them by spaces (for ex. `QueueRoutines(Coroutine1(), Coroutine2())`)
 
 **Example:**
 
