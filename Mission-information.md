@@ -24,6 +24,8 @@ protected object MissionObject {get;}
 
 This property holds the current `Mission` object of the game.
 
+This object corresponds to `SceneManager.Instance.GameplayState.Mission` in the game's internal code.
+
 ****
 
 ```cs
