@@ -10,6 +10,8 @@ This delegate will be called every time a non-ignored* module is solved.
 
 The passed `string` is the name of the solved module, the passed `bool` will be true if every non-ignored module is solved or there's only one unsolved module left, otherwise false.
 
+**Note**: This delegate won't be triggered if there's no `KMBombInfo` component attached to the module.
+
 **Example:**
 
 ```cs
