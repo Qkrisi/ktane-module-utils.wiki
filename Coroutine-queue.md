@@ -27,7 +27,7 @@ protected void QueueRoutines(params IEnumerator[] routines);
 | -- | -- | -- |
 | id | DefaultID | The ID of the queue |
 | SplitYields | `false` | Indicates whether the coroutine should be splitted by its yields. *More detailed explanation below* |
-| routines | - | The coroutines to queue |
+| routines | - | The coroutines to enqueue |
 
 **ArgumentException**: The specified ID is either null, or only has whitespaces.
 
