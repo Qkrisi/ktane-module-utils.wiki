@@ -6,7 +6,7 @@
 protected int TwitchID { get; }
 ```
 
-This property holds the ID Twitch Plays assigned to the module. Not recommended to be used before `KMBombModule.OnActivate`
+This property holds the ID Twitch Plays assigned to the module. Not recommended to be used before `KMBombModule.OnActivate()` or `KMNeedyModule.OnActivate()`
 
 ****
 
