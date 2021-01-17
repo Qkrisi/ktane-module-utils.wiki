@@ -30,7 +30,7 @@ Will be true if the bomb is in Zen Mode.*
 protected bool IsTestHarness {get;}
 ```
 
-Will be true if the bomb is started in the Unity Editor.
+Will be true if the bomb was started in the Unity Editor.
 
 ****
 
