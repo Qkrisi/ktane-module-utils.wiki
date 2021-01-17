@@ -10,7 +10,7 @@ This property holds the ID Twitch Plays assigned to the module. Not recommended 
 
 ****
 
-## Send message
+## Send messages
 
 ```cs
 protected void SendTwitchMessage(string message);
