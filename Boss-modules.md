@@ -45,4 +45,4 @@ Use this function, so the above delegate can skip ignored modules!
 protected bool WatchSolves = true;
 ```
 
-When set to false, the OnNewStage delegate won't be triggered.
+When set to false, the `OnNewStage` delegate won't be triggered.
