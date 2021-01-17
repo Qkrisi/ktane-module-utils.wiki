@@ -8,6 +8,8 @@ protected int TwitchID { get; }
 
 This property holds the ID Twitch Plays assigned to the module. Not recommended to be used before `KMBombModule.OnActivate()` or `KMNeedyModule.OnActivate()`
 
+If Twitch Plays is not present or inactive, the value will be `-1`.
+
 ****
 
 ## Send messages
