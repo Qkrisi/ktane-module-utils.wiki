@@ -15,3 +15,19 @@ protected KMBombInfo BombInfo {get;}
 ````
 
 If present, this property will hold the KMBombInfo component of the module.
+
+****
+
+```cs
+protected KMBombModule BombModule {get;}
+````
+
+If present, this property will hold the KMBombModule component of the module.
+
+****
+
+```cs
+protected KMNeedyModule NeedyModule {get;}
+````
+
+If present, this property will hold the KMNeedyModule component of the module.
