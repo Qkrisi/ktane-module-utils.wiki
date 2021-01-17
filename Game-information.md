@@ -34,4 +34,4 @@ Will be true if the bomb is started in the Unity Editor.
 
 ****
 
-*Read more about these fields [here](https://github.com/samfundev/KtaneTwitchPlays/wiki/External-Mod-Module-Support#additional-implementation-tasks).
+*Not recommended to use before `KMBombModule.OnActivate()` or `KMNeedyModule.OnActivate()`. Read more about these fields [here](https://github.com/samfundev/KtaneTwitchPlays/wiki/External-Mod-Module-Support#additional-implementation-tasks).
