@@ -1,6 +1,6 @@
 # ReflectionHelper
 
-This class contains methods that help you find a specific type.
+This class contains methods that help you find a specific type. (Origin: [Mod Selector](https://github.com/ashbash1987/ktanemod-modselector))
 
 ****
 
