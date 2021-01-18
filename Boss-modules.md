@@ -20,7 +20,7 @@ protected override void Start()
     base.Start();
     OnNewStage += (ModuleName, ReadyToSolve) => {     //Can be replaced with delegate(string ModuleName, bool ReadyToSolve)
         Debug.LogFormat("New solved module: {0}", ModuleName);
-    }
+    };
 }
 ```
 
