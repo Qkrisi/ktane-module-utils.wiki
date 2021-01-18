@@ -46,4 +46,6 @@ All the present scores on Twitch Plays, key is the name of the category
 | `PerAction` | Points awarded by the (regular) module on each deactivation (for ex. Souvenir, The Swan) |
 | `PerModule` | Points awarded for each module (PPM) |
 
+Only those categories are in the dictionary, that the module has scores in.
+
 **Note**: On older versions of Twitch Plays, only `TwitchPlaysScores["BaseScore"]` and `TwitchPlaysScore` will be available!
