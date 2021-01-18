@@ -1,4 +1,4 @@
-# Module Scores
+# Module scores
 
 ```cs
 protected double TweaksScore {get;}
