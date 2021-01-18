@@ -43,7 +43,7 @@ protected override void Start()
     base.Start();
     GetComponent<KMBombModule>().OnActivate += () => {
         QueueRoutines(PlayAudio())   //Now the start sounds won't play at the same time
-    }
+    };
 }
 
 IEnumerator PlayAudio()
@@ -67,7 +67,7 @@ protected override void Start()
         QueueRoutines("Audio", PlayAudio());
         QueueRoutines("Animation", PlayAnimation());
         //Now there won't be more than one audio or animation playing, but there can be audio and animation playing at the same time.
-    }
+    };
 }
 
 IEnumerator PlayAudio()
