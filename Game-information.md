@@ -38,7 +38,7 @@ Will be true if the bomb was started in the Unity Editor.
 protected bool ColorblindMode {get;}
 ```
 
-Will be true if colorblind mode is enabled.
+Will be true if colorblind mode is enabled. (Requires `KMColorblindMode`)
 
 ****
 
