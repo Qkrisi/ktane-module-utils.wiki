@@ -45,3 +45,5 @@ All the present scores on Twitch Plays, key is the name of the category
 | `Deactivations` | This score is added to the player's (who claimed the module) score reward each time the needy was deactivated |
 | `PerAction` | Points awarded by the (regular) module on each deactivation (for ex. Souvenir, The Swan) |
 | `PerModule` | Points awarded for each module (PPM) |
+
+**Note**: On older versions of Twitch Plays, only `TwitchPlaysScores["BaseScore"]` and `TwitchPlaysScore` will be available!
