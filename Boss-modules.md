@@ -44,6 +44,14 @@ Use this function, so the above delegate can skip ignored modules!
 ****
 
 ```cs
+protected string[] IgnoredModules;
+```
+
+Array of ignored modules
+
+****
+
+```cs
 protected bool WatchSolves = true;
 ```
 
