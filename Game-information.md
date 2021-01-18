@@ -34,4 +34,12 @@ Will be true if the bomb was started in the Unity Editor.
 
 ****
 
+```cs
+protected bool ColorblindMode {get;}
+```
+
+Will be true if colorblind mode is enabled.
+
+****
+
 *Not recommended to use before `KMBombModule.OnActivate()` or `KMNeedyModule.OnActivate()`. Read more about these fields [here](https://github.com/samfundev/KtaneTwitchPlays/wiki/External-Mod-Module-Support#additional-implementation-tasks).
