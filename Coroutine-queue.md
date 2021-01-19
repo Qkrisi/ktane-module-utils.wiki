@@ -90,6 +90,33 @@ IEnumerator PlayAnimation()
 
 ****
 
+### `protected class SkipRequeue`
+
+```cs
+public SkipRequeue(object value);
+```
+
+When using `SplitYields` with the value of `true`, yielding an instance of this class will skip the reque and won't skip to the next coroutine in the queue.
+
+`value` is the object the coroutine will yield.
+
+**Example:**
+
+```cs
+IEnumerator ShowButton()
+{
+    foreach(var Button in Buttons)
+    {
+        Button.SetActive(true);
+        yield return new SkipRequeue(new WaitForSeconds(3f));   //The next part won't be requeued
+        Button.SetActive(false);
+        yield return new WaitForSeconds(5f);     //The next button show will be requeued
+    }
+}
+````
+
+****
+
 ### *SplitYields
 
 If the `SplitYields` argument is set to true, when the queue gets to the coroutine, only its first part will run (the code before the first yield), then the yield gets executed (for ex. `WaitForSeconds`), and then the next part will be put at the end of the queue.
