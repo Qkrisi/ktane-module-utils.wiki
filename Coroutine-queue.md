@@ -23,6 +23,8 @@ protected void QueueRoutines(bool SplitYields, params IEnumerator[] routines);
 protected void QueueRoutines(params IEnumerator[] routines);
 ```
 
+Declaring method: `Awake`
+
 | Parameter name | Default value | Description |
 | -- | -- | -- |
 | id | DefaultID | The ID of the queue |
