@@ -2,7 +2,7 @@ To use the utilities, the class of the module has to derive from `KtaneModule` i
 
 `Awake`, `Start` and `Update` have to be overridden in order to be used! (To use the utilities, the base methods have to be called if the mentioned functions are overriden!)
 
-The variables/methods mentioned in the wiki pages don’t have to be declared. They are already declared in the `KtaneModule` class.
+The variables/methods mentioned in the wiki pages don’t have to be declared. They are already declared in the `KtaneModule` class. Please not that each of them can only be used in/after the method mentioned at its corresponding wiki section.
 
 **Example:**
 
