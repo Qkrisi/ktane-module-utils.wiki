@@ -37,6 +37,8 @@ protected string[] GetIgnoredModules(string ModuleName, string[] @default = null
 protected string[] GetIgnoredModules(KMBombModule Module, string[] @default = null);
 ```
 
+Declaring method: `Start`
+
 These functions internally call `KMBossModule.GetIgnoredModules` and stores the returned values in a `string[]`: `IgnoredModules` - The returned value is a reference to said array.
 
 Use this function, so the above delegate can skip ignored modules!
