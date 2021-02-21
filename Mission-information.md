@@ -6,6 +6,8 @@
 protected string MissionName {get;}
 ```
 
+Declaring method: `Start`
+
 This property holds the currently running mission's name.
 
 ****
@@ -14,6 +16,8 @@ This property holds the currently running mission's name.
 protected string MissionID {get;}
 ```
 
+Declaring method: `Start`
+
 This property holds the currently running mission's ID.
 
 ****
@@ -21,6 +25,8 @@ This property holds the currently running mission's ID.
 ```cs
 protected object MissionObject {get;}
 ```
+
+Declaring method: `Start`
 
 This property holds the current `Mission` object of the game.
 
@@ -32,6 +38,8 @@ This object corresponds to `SceneManager.Instance.GameplayState.Mission` in the 
 protected List<string> GetUnsolvedModuleNames();
 ```
 
+Declaring method: `Start`
+
 Returns a list of unsolved module names.
 
 **ModuleException**: There is no `KMBombInfo` component attached.
@@ -41,6 +49,8 @@ Returns a list of unsolved module names.
 ```cs
 protected List<string> GetUnsolvedModuleIDs();
 ```
+
+Declaring method: `Start`
 
 Returns a list of unsolved module IDs.
 
