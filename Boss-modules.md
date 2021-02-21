@@ -6,6 +6,8 @@
 protected Action<string, bool> OnNewStage;
 ```
 
+Declaring method: `-`
+
 This delegate will be called every time a non-ignored* module is solved.
 
 The passed `string` is the name of the solved module, the passed `bool` will be true if every non-ignored module is solved or there's only one unsolved module left, otherwise false.
@@ -47,6 +49,8 @@ Use this function, so the above delegate can skip ignored modules!
 protected string[] IgnoredModules;
 ```
 
+Declaring method: `GetIgnoredModules`
+
 Array of ignored modules
 
 ****
@@ -54,5 +58,7 @@ Array of ignored modules
 ```cs
 protected bool WatchSolves = true;
 ```
+
+Declaring method: `-`
 
 When set to false, the `OnNewStage` delegate won't be triggered.
