@@ -4,6 +4,8 @@
 protected double TweaksScore {get;}
 ```
 
+Declaring method: `Start`
+
 Base score on Tweaks, `-1` if not present
 
 ****
@@ -11,6 +13,8 @@ Base score on Tweaks, `-1` if not present
 ```cs
 protected double TweaksPPM {get;}
 ```
+
+Declaring method: `Start`
 
 Points Per Module on Tweaks, `-1` if not present
 
@@ -20,6 +24,8 @@ Points Per Module on Tweaks, `-1` if not present
 protected float TwitchPlaysScore {get;}
 ```
 
+Declaring method: `Start`
+
 Base score on Twitch Plays, `-1` if not present
 
 ****
@@ -28,6 +34,8 @@ Base score on Twitch Plays, `-1` if not present
 protected float TwitchPlaysPPM {get;}
 ```
 
+Declaring method: `Start`
+
 Points Per Module on Twitch Plays, `-1` if not present
 
 ****
@@ -35,6 +43,8 @@ Points Per Module on Twitch Plays, `-1` if not present
 ```cs
 protected Dictionary<string, float> TwitchPlaysScores {get;}
 ```
+
+Declaring method: `Start`
 
 All the present scores on Twitch Plays, key is the name of the category
 
