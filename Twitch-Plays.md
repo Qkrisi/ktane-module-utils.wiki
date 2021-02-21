@@ -19,4 +19,6 @@ protected void SendTwitchMessage(string message);
 protected void SendTwitchMessageFormat(string message, params object[] args);
 ```
 
+Declaring method: `Start`
+
 If Twitch Plays is active, the above methods will send the specified message to the Twitch chat.
