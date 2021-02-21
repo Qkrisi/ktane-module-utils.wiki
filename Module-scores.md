@@ -24,7 +24,7 @@ Points Per Module on Tweaks, `-1` if not present
 protected float TwitchPlaysScore {get;}
 ```
 
-Declaring method: `Start`
+Declaring method: `Module.OnActivate`
 
 Base score on Twitch Plays, `-1` if not present
 
@@ -34,7 +34,7 @@ Base score on Twitch Plays, `-1` if not present
 protected float TwitchPlaysPPM {get;}
 ```
 
-Declaring method: `Start`
+Declaring method: `Module.OnActivate`
 
 Points Per Module on Twitch Plays, `-1` if not present
 
@@ -44,7 +44,7 @@ Points Per Module on Twitch Plays, `-1` if not present
 protected Dictionary<string, float> TwitchPlaysScores {get;}
 ```
 
-Declaring method: `Start`
+Declaring method: `Module.OnActivate`
 
 All the present scores on Twitch Plays, key is the name of the category
 
