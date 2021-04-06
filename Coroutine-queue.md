@@ -6,8 +6,6 @@ You can run multiple coroutine queues simultaneously using queue IDs.
 
 A queue will start its first coroutine immediately after its queued and will only advance when the coroutine is finished*.
 
-## ⠀
-
 ****
 
 
